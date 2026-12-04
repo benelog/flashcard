@@ -1,0 +1,17 @@
+# korean-tech-writing 스킬의 scripts/lint.py 설정. 저장소 루트나 book/에서 실행하면 이 파일을 읽는다.
+
+# 원고는 downdoc으로 마크다운으로 변환해 VitePress가 빌드한다.
+# Asciidoctor의 constrained 마크업 규칙이 적용되지 않으므로 한글 조사 앞 단일 백틱·강조 검사를 끈다. (2026-12-05)
+disable = AsciiDoc
+
+# book/AGENTS.md "이 책의 예외와 추가 판단"에 적힌 의도적 예외
+# "두 갈래" 비유 위의 분기 서술
+allow = 가장 크게 갈리는
+# 스프레드시트·자물쇠 비유를 맺는 문장
+allow = 지켜 주는 셈이다, 자물쇠로 쓴 셈이다
+# 정확성에 필요한 한정(references 허용 예와 같은 문장)
+allow = 사실상 자바스크립트뿐
+# Git 브랜치를 가리키는 실제 분기
+allow = 이력이 여러 갈래로
+# 소스 파일의 절 이름 인용
+allow = 홈 — 책 표지
