@@ -225,7 +225,7 @@ PWA 쪽만 6.5 대 17.2로 기울었다.
 
 - `book.config.mjs`의 `toc`: 도입 그룹을 "서문"으로 축소, 1부에 요구사항 장 추가, 전체 번호 재부여(1~36), 부록 둘 등록
 - `book-template/lib/toc.mjs`: 부록이 둘 이상일 때 "부록 A"·"부록 B"를 라벨로 읽도록 정규식 확장(전에는 "부록" 하나만 인식해 참조가 모호해졌다)
-- `doc/CLAUDE.md`: 장 구성 표, 부별 장 범위, 용어 소유권 표(부록 A가 NoSQL 상자를 가져갔고, 삭제된 `setup.adoc`이 갖고 있던 상자 다섯이 `first-run.adoc`으로, 도입에 있던 상자 아홉이 `part1/requirements.adoc`으로 이관된 것을 반영), 동음이의어 절의 장 번호
+- `doc/CLAUDE.md`: 장 구성 표, 부별 장 범위, 용어 소유권 표(부록 A가 NoSQL 상자를 가져갔고, 삭제된 `setup.adoc`에 있던 상자 다섯이 `first-run.adoc`으로, 도입에 있던 상자 아홉이 `part1/requirements.adoc`으로 이관된 것을 반영), 동음이의어 절의 장 번호
 
 ## 3부에서 2부의 재탕을 걷어냈다 (2026-07-25)
 
